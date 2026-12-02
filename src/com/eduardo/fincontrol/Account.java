@@ -5,7 +5,10 @@ public abstract class Account {
     private final String holder;
     protected double balance;
     public Account(int number, String holder, double balance) {
-        if (number <= 0 || holder == null || holder.isBlank() || holder.contains("\n") || holder.contains("\r") || !Double.isFinite(balance) || balance < 0) throw new IllegalArgumentException("Dados inválidos");
+        this(number, holder, balance, 0.0);
+    }
+    protected Account(int number, String holder, double balance, double minimumBalance) {
+        if (number <= 0 || holder == null || holder.isBlank() || holder.contains("\n") || holder.contains("\r") || !Double.isFinite(balance) || balance < minimumBalance) throw new IllegalArgumentException("Dados inválidos");
         this.number=number; this.holder=holder.trim(); this.balance=balance;
     }
     public int getNumber(){ return number; }
