@@ -81,3 +81,7 @@ O projeto utiliza CSV para manter a execução simples e educacional. Não há a
 Desenvolvido por **Eduardo de Toledo Dias**.
 
 [Portfólio](https://dudxzz-25.github.io/portfolio-web/) · [GitHub](https://github.com/dudxzz-25) · [LinkedIn](https://www.linkedin.com/in/eduardo-de-toledo-dias-880b9834b/)
+
+## Segurança, qualidade e limitações operacionais
+
+O sistema continua demonstrativo e não deve operar dinheiro real. Rejeita valores NaN e infinitos, previne transferências para a própria conta e valida o saldo de destino antes de debitar. CSV não é armazenamento financeiro seguro; não há autenticação, criptografia ou transações ACID. A precisão monetária ainda requer migração para BigDecimal.

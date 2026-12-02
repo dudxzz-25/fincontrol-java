@@ -4,6 +4,9 @@ on:
   push:
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   build-and-smoke-test:
     runs-on: ubuntu-latest
@@ -22,3 +25,8 @@ jobs:
           grep -q "CI User" /tmp/fincontrol.out
           grep -q "saldo R\$ 150.00" /tmp/fincontrol.out
           mv /tmp/accounts.csv data/accounts.csv
+
+      - name: Run account regression tests
+        run: |
+          javac -cp out -d out tests/TestAccount.java
+          java -cp out TestAccount
