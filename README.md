@@ -1,3 +1,35 @@
+# FinControl Java — Banking CLI Demonstration
+
+[![CI](https://github.com/dudxzz-25/fincontrol-java/actions/workflows/ci.yml/badge.svg)](https://github.com/dudxzz-25/fincontrol-java/actions/workflows/ci.yml)
+
+A command-line banking simulation demonstrating object-oriented design and CSV persistence.
+
+**Business use case:** Illustrates account management, transaction workflows and domain modeling.
+
+## What is implemented
+
+Checking and savings accounts, deposits, withdrawals, transfers, account listing and CSV persistence; a SQL schema for a possible database evolution.
+
+**Stack:** Java, OOP, CSV, SQL.
+
+## Run locally
+
+From the repository root:
+
+```bash
+bash build.sh
+java -cp out com.eduardo.fincontrol.Main
+```
+
+
+**Scope and limitations:** Educational simulation, not a production financial system. No authentication, encryption or transactional database. Do not use real financial data.
+
+[Leia a documentação em português](#português-brasil)
+
+---
+
+## Português (Brasil)
+
 # FinControl Java
 
 <p align="center">
